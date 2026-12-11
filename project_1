@@ -30,7 +30,7 @@
   <section class="max-w-5xl mx-auto px-6 pt-10">
     <div class="bg-[#171a21] rounded-3xl border border-[#232733] p-6">
       <h2 class="text-xl font-bold mb-4">📑 Projects Overview</h2>
-      <div class="flex flex-wrap gap-4"
+      <div class="flex flex-wrap gap-4">
         <a href="#project2" class="bg-[#222733] hover:bg-[#2f3542] transition px-6 py-3 rounded-xl text-sm font-medium">
           🔸 TS-54 Mobile with MTX
         </a>
