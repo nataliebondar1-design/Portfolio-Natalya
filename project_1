@@ -115,22 +115,22 @@
         </div>
         
         <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/A145_03.webp" class="w-full hover:scale-105 transition duration-300" />
+          <img src="images/A145_03.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Mobile Base Back-Angle View</p>
         </div>
         
         <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/A145_04.webp" class="w-full hover:scale-105 transition duration-300" />
+          <img src="images/A145_04.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Mobile MTX Front-Angle View</p>
         </div>
         
         <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/A145_05.webp" class="w-full hover:scale-105 transition duration-300" />
+          <img src="images/A145_05.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Mobile MTX back-Angle View</p>
         </div>
         
         <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/A145_06.webp" class="w-full hover:scale-105 transition duration-300" />
+          <img src="images/A145_06.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Wireframe</p>
         </div>
         
