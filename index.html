@@ -3,246 +3,271 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tiger-Maus Projects</title>
+  <title>Private Portfolio</title>
+
   <script src="https://cdn.tailwindcss.com"></script>
+
   <style>
-    html { scroll-behavior: smooth; }
-    body { background: #0f1115; }
-    .project-section { scroll-margin-top: 80px; }
+    body {
+      background: #0f1115;
+      overflow-x: hidden;
+    }
+
+    .project-card {
+      transition: all 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .project-image {
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .hidden-site {
+      display: none;
+    }
   </style>
 </head>
-<body class="bg-[#0f1115] text-white font-sans">
+<body class="text-white font-sans">
 
-  <!-- HEADER -->
-  <header class="border-b border-[#1f232c] sticky top-0 backdrop-blur bg-[#0f1115cc] z-50">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-      <a href="index.html" class="text-2xl font-bold hover:text-blue-400 transition">← Back</a>
-      <div class="text-right">
-        <h1 class="text-xl font-semibold">Tiger-Maus Projects</h1>
-        <p class="text-sm text-gray-400">Vehicle / Game Ready</p>
-      </div>
-    </div>
-  </header>
+  <!-- PASSWORD SCREEN -->
+  <div id="loginScreen" class="min-h-screen flex items-center justify-center px-4">
+    <div class="w-full max-w-md bg-[#171a21] rounded-2xl p-8 shadow-2xl border border-[#252934]">
 
-  <!-- ============================================ -->
-  <!-- ОГЛАВЛЕНИЕ / НАВИГАЦИЯ -->
-  <!-- ============================================ -->
-  <section class="max-w-5xl mx-auto px-6 pt-10">
-    <div class="bg-[#171a21] rounded-3xl border border-[#232733] p-6">
-      <h2 class="text-xl font-bold mb-4">📑 Projects Overview</h2>
-      <div class="flex flex-wrap gap-4">
-        <a href="#project1" class="bg-[#222733] hover:bg-[#2f3542] transition px-6 py-3 rounded-xl text-sm font-medium">
-          🔹 Tiger-Maus Tank PC
-        </a>
-        <a href="#project2" class="bg-[#222733] hover:bg-[#2f3542] transition px-6 py-3 rounded-xl text-sm font-medium">
-          🔸 Tiger-Maus Mobile with MTX
-        </a>
-      </div>
-    </div>
-  </section>
+      <h1 class="text-3xl font-bold mb-2 text-center">
+        Private Portfolio
+      </h1>
 
-  <!-- ============================================================ -->
-  <!-- ПРОЕКТ 1: TIGER-MAUS TANK -->
-  <!-- ============================================================ -->
-  <section id="project1" class="project-section max-w-7xl mx-auto px-6 pt-16">
-
-    <div class="border-l-4 border-blue-500 pl-4 mb-6">
-      <h2 class="text-3xl font-bold">Tiger-Maus PC Tank</h2>
-      <p class="text-gray-400">Vehicle / Game Ready</p>
-    </div>
-
-    <!-- HERO IMAGE -->
-    <div class="rounded-3xl overflow-hidden border border-[#232733] bg-[#171a21]">
-      <img src="image/Tiger_Maus_hero.webp" class="w-full object-cover max-h-[700px]" />
-    </div>
-
-    <!-- PROJECT INFO -->
-    <div class="bg-[#171a21] rounded-3xl border border-[#232733] p-10 mt-6">
-      <p class="text-gray-300 leading-relaxed text-lg mb-8">
-        Real-time heavy tank created for game production. Features detailed armor plates, PBR materials, and optimized topology for smooth performance.
+      <p class="text-gray-400 text-center mb-8">
+        Access protected by password
       </p>
 
-      <!-- SOFTWARE -->
-      <div class="flex gap-3 flex-wrap mb-10">
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Maya</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Substance Painter</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Zbrush</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Marmoset</span>
-      </div>
+      <input
+        id="passwordInput"
+        type="password"
+        placeholder="Enter password"
+        class="w-full bg-[#0f1115] border border-[#2f3542] rounded-xl px-4 py-3 outline-none focus:border-blue-500 transition"
+      />
 
-      <!-- STATS -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Triangles</p>
-          <p class="text-xl font-semibold">60k</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Textures</p>
-          <p class="text-xl font-semibold">3 × 2k sets</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Workflow</p>
-          <p class="text-xl font-semibold">Game Ready</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Year</p>
-          <p class="text-xl font-semibold">2024-2025</p>
-        </div>
-      </div>
+      <button
+        onclick="checkPassword()"
+        class="w-full mt-4 bg-blue-600 hover:bg-blue-500 transition rounded-xl py-3 font-semibold"
+      >
+        Enter
+      </button>
+
+      <p id="errorText" class="text-red-400 text-sm mt-4 hidden">
+        Wrong password
+      </p>
     </div>
-
-    <!-- GALLERY -->
-    <div class="mt-10">
-      <h3 class="text-2xl font-bold mb-6">📸 Gallery</h3>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        
-        <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/Tiger_Maus_angle1.webp" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Angle View</p>
-        </div>
-        
-        <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/Tiger_Maus_angle2.webp" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Angle View</p>
-        </div>
-        
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/Tiger_Maus_Side.webp" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Side View</p>
-        </div>
-        
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/Tiger_Maus_Back.webp" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Back View</p>
-        </div>
-        
-      </div>
-    </div>
-
-  </section>
-
-  <!-- РАЗДЕЛИТЕЛЬ -->
-  <div class="max-w-5xl mx-auto px-6 py-12">
-    <div class="border-t border-[#232733]"></div>
   </div>
 
-  <!-- ============================================================ -->
-  <!-- ПРОЕКТ 2: TIGER-MAUS MOBILE WITH MTX -->
-  <!-- ============================================================ -->
-  <section id="project2" class="project-section max-w-7xl mx-auto px-6 pb-16">
 
-    <div class="border-l-4 border-green-500 pl-4 mb-6">
-      <h2 class="text-3xl font-bold">Tiger-Maus Mobile with MTX</h2>
-      <p class="text-gray-400">Vehicle / Game Ready</p>
-    </div>
+ <!-- MAIN SITE -->
+  <div id="siteContent" class="hidden-site">
 
-    <!-- HERO IMAGE -->
-    <div class="rounded-3xl overflow-hidden border border-[#232733] bg-[#171a21]">
-      <img src="image/tigermaus_03.jpg" class="w-full object-cover max-h-[700px]" />
-    </div>
+    <!-- HEADER -->
+    <header class="border-b border-[#1f232c] sticky top-0 backdrop-blur bg-[#0f1115cc] z-50">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
-    <!-- PROJECT INFO -->
-    <div class="bg-[#171a21] rounded-3xl border border-[#232733] p-10 mt-6">
-      <p class="text-gray-300 leading-relaxed text-lg mb-8">
-        Full-cycle asset creation from low/high poly modeling, rigging and animations to engine integration.
-      </p>
+        <div>
+          <h1 class="text-2xl font-bold">Lukoyanov Vadim Portfolio</h1>
+          <p class="text-sm text-gray-400">Vehicle | MTX | Hard Surface Artist</p>
+        </div>
 
-      <!-- SOFTWARE -->
-      <div class="flex gap-3 flex-wrap mb-10">
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Maya</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Substance</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Zbrush</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Marmoset</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">Blender</span>
-        <span class="bg-[#222733] px-4 py-2 rounded-full text-sm">DAVA Engine</span>
+        <nav class="flex gap-6 text-sm text-gray-300">
+          <a href="#projects" class="hover:text-white">Projects</a>
+          <a href="#about" class="hover:text-white">About</a>
+          <a href="#contact" class="hover:text-white">Contact</a>
+        </nav>
+
       </div>
+    </header>
 
-      <!-- STATS -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Triangles Base</p>
-          <p class="text-xl font-semibold">7k</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Triangles MTX</p>
-          <p class="text-xl font-semibold">9k</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Textures Base</p>
-          <p class="text-xl font-semibold">Base model: 1 UV set, 2K</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Textures MTX</p>
-          <p class="text-xl font-semibold">Skin model: 2 UV sets, 2K ( Base tank ) + 2048×1024 ( Skin) </p>
-        </div>
-      </div>
 
-      <!-- ДОПОЛНИТЕЛЬНЫЕ СТАТЫ -->
-      <div class="grid grid-cols-2 md:grid-cols-3 gap-6 mt-6">
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Workflow</p>
-          <p class="text-xl font-semibold">Game Ready</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Year</p>
-          <p class="text-xl font-semibold">2025</p>
-        </div>
-        <div>
-          <p class="text-gray-400 text-sm mb-1">Engine</p>
-          <p class="text-xl font-semibold">DAVA</p>
-        </div>
-      </div>
-
-      <!-- YOUTUBE LINK -->
-      <div class="mt-8 pt-6 border-t border-[#232733]">
-        <a href="https://www.youtube.com/watch?v=bE6kf2tPLYY" target="_blank" 
-           class="inline-flex items-center gap-3 bg-red-600 hover:bg-red-500 transition px-6 py-3 rounded-xl font-semibold">
-          <span>▶</span> Official studio showcase (YouTube)
-        </a>
+    <!-- HERO -->
+<section class="max-w-7xl mx-auto px-6 pt-16 pb-10">
+  <div class="rounded-3xl overflow-hidden relative h-[420px] bg-gradient-to-br from-[#1a1f2e] to-[#0f1115] border border-[#232733]">
+    
+    <div class="relative z-10 h-full flex items-end p-10">
+      <div>
+        <p class="uppercase text-sm tracking-[0.2em] text-gray-300 mb-3">
+          NDA Portfolio
+        </p>
+        <h2 class="text-5xl font-bold max-w-3xl leading-tight">
+          Real-time vehicle | hard surface and MTX assets for games
+        </h2>
       </div>
     </div>
+  </div>
+</section>
 
-    <!-- GALLERY -->
-    <div class="mt-10">
-      <h3 class="text-2xl font-bold mb-6">📸 Gallery</h3>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        
-        <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_01.jpg" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Mobile Base Front-Angle View</p>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="max-w-7xl mx-auto px-6 py-10">
+
+      <div class="flex items-center justify-between mb-8">
+        <h2 class="text-3xl font-bold">Projects</h2>
+
+        <div class="flex gap-3 text-sm">
+          <button class="bg-[#1b1f27] px-4 py-2 rounded-xl hover:bg-[#262b36] transition">
+            Vehicles
+          </button>
+
+          <button class="bg-[#1b1f27] px-4 py-2 rounded-xl hover:bg-[#262b36] transition">
+            Props
+          </button>
+
+          <button class="bg-[#1b1f27] px-4 py-2 rounded-xl hover:bg-[#262b36] transition">
+            WIP
+          </button>
         </div>
-        
-        <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_02.jpg" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Mobile Base Back-Angle View</p>
-        </div>
-        
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_03.jpg" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Mobile MTX Front-Angle View</p>
-        </div>
-        
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_04.jpg" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Mobile MTX back-Angle View</p>
-        </div>
-        
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_05.jpg" class="w-full hover:scale-105 transition duration-300" />
-          <p class="text-sm text-gray-400 p-3">Wireframe</p>
-        </div>
-        
+      </div>
+
+
+      <!-- GRID -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+
+  <!-- CARD 1: Tiger Maus -->
+  <a href="project_1.html" class="project-card group block bg-[#171a21] rounded-2xl overflow-hidden border border-[#232733]">
+    <img src="image/Tiger_Maus_preview.webp" class="project-image w-full group-hover:scale-105 transition duration-300" />
+    <div class="p-5">
+      <div class="flex items-center justify-between mb-2">
+        <h3 class="text-xl font-semibold">Tiger Maus PC | Mobile | MTX</h3>
+        <span class="text-xs text-gray-400">2024-2025</span>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed">Game-ready armored vehicle.</p>
+      <div class="flex gap-2 mt-4 flex-wrap">
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Maya</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Substance Painter</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Zbrush</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Marmoset</span>
       </div>
     </div>
+  </a>
 
-  </section>
+  <!-- CARD 2: Crusader PC -->
+  <a href="project_2.html" class="project-card group block bg-[#171a21] rounded-2xl overflow-hidden border border-[#232733]">
+    <img src="image/Crusader_01.webp" class="project-image w-full group-hover:scale-105 transition duration-300" />
+    <div class="p-5">
+      <div class="flex items-center justify-between mb-2">
+        <h3 class="text-xl font-semibold">Crusader PC</h3>
+        <span class="text-xs text-gray-400">2025</span>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed">Game-ready armored vehicle.</p>
+      <div class="flex gap-2 mt-4 flex-wrap">
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Maya</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Substance Painter</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Zbrush</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Marmoset</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Blender</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">DAVA Engine</span>
+      </div>
+    </div>
+  </a>
 
-  <!-- BACK BUTTON -->
-  <section class="max-w-7xl mx-auto px-6 pb-24">
-    <a href="index.html" class="inline-block bg-blue-600 hover:bg-blue-500 transition px-8 py-3 rounded-xl font-semibold">
-      ← Back to Portfolio
-    </a>
-  </section>
+  <!-- CARD 3: Ice Gun Mobile MTX -->
+  <a href="project_3.html" class="project-card group block bg-[#171a21] rounded-2xl overflow-hidden border border-[#232733]">
+    <img src="image/icegun_01.jpg" class="project-image w-full group-hover:scale-105 transition duration-300" />
+    <div class="p-5">
+      <div class="flex items-center justify-between mb-2">
+        <h3 class="text-xl font-semibold">Ice Gun Mobile MTX</h3>
+        <span class="text-xs text-gray-400">2025</span>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed">Game-ready MTX asset with PBR workflow and Rigging and Animations.</p>
+      <div class="flex gap-2 mt-4 flex-wrap">
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Maya</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Substance Painter</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Zbrush</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Marmoset</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Blender</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">DAVA Engine</span>
+      </div>
+    </div>
+  </a>
+
+  <!-- CARD 4: Mouse Mobile MTX -->
+  <a href="project_4.html" class="project-card group block bg-[#171a21] rounded-2xl overflow-hidden border border-[#232733]">
+    <img src="image/mouse_01.jpg" class="project-image w-full group-hover:scale-105 transition duration-300" />
+    <div class="p-5">
+      <div class="flex items-center justify-between mb-2">
+        <h3 class="text-xl font-semibold">Mouse Mobile MTX</h3>
+        <span class="text-xs text-gray-400">2026</span>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed">Game-ready MTX asset with PBR workflow and Rigging and Animations.</p>
+      <div class="flex gap-2 mt-4 flex-wrap">
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Maya</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Substance Painter</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Zbrush</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Marmoset</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">Blender</span>
+        <span class="bg-[#222733] text-xs px-3 py-1 rounded-full">DAVA Engine</span>
+      </div>
+    </div>
+  </a>
+      </div>
+    </section>
+
+
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-5xl mx-auto px-6 py-20">
+      <div class="bg-[#171a21] border border-[#232733] rounded-3xl p-10">
+
+        <h2 class="text-3xl font-bold mb-6">About</h2>
+
+        <p class="text-gray-300 leading-relaxed text-lg">
+          3D vehicle artist focused on game-ready hard surface assets, optimization, materials, and realistic workflows for real-time engines.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 pb-24">
+      <div class="bg-[#171a21] border border-[#232733] rounded-3xl p-10">
+
+        <h2 class="text-3xl font-bold mb-6">Contact</h2>
+
+        <div class="space-y-3 text-gray-300">
+          <p>Email: Luukuumka@gmail.com</p>
+          <p><a href="https://www.artstation.com/lukumka">ArtStation:https://www.artstation.com/lukumka</a></p>
+          <p>Telegram: https://t.me/Vadim_Lukoianov</p>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+
+  <script>
+    const PASSWORD = "NDA_LV";
+
+    function unlockSite() {
+      document.getElementById("loginScreen").style.display = "none";
+      document.getElementById("siteContent").style.display = "block";
+    }
+
+    function checkPassword() {
+      const input = document.getElementById("passwordInput").value;
+
+      if (input === PASSWORD) {
+        localStorage.setItem("portfolioAuth", "true");
+        unlockSite();
+      } else {
+        document.getElementById("errorText").classList.remove("hidden");
+      }
+    }
+
+    if (localStorage.getItem("portfolioAuth") === "true") {
+      unlockSite();
+    }
+  </script>
 
 </body>
 </html>
