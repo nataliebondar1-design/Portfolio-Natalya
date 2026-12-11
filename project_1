@@ -50,7 +50,7 @@
 
     <!-- HERO IMAGE -->
     <div class="rounded-3xl overflow-hidden border border-[#232733] bg-[#171a21]">
-      <img src="image/tigermaus_03.jpg" class="w-full object-cover max-h-[700px]" />
+      <img src="images/A145_01.webp" class="w-full object-cover max-h-[700px]" />
     </div>
 
     <!-- PROJECT INFO -->
@@ -104,42 +104,33 @@
         </div>
       </div>
 
-      <!-- YOUTUBE LINK -->
-      <div class="mt-8 pt-6 border-t border-[#232733]">
-        <a href="https://www.youtube.com/watch?v=bE6kf2tPLYY" target="_blank" 
-           class="inline-flex items-center gap-3 bg-red-600 hover:bg-red-500 transition px-6 py-3 rounded-xl font-semibold">
-          <span>▶</span> Official studio showcase (YouTube)
-        </a>
-      </div>
-    </div>
-
     <!-- GALLERY -->
     <div class="mt-10">
       <h3 class="text-2xl font-bold mb-6">📸 Gallery</h3>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         
         <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_01.jpg" class="w-full hover:scale-105 transition duration-300" />
+          <img src="images/A145_02.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Mobile Base Front-Angle View</p>
         </div>
         
         <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_02.jpg" class="w-full hover:scale-105 transition duration-300" />
+          <img src="image/A145_03.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Mobile Base Back-Angle View</p>
         </div>
         
         <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_03.jpg" class="w-full hover:scale-105 transition duration-300" />
+          <img src="image/A145_04.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Mobile MTX Front-Angle View</p>
         </div>
         
         <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_04.jpg" class="w-full hover:scale-105 transition duration-300" />
+          <img src="image/A145_05.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Mobile MTX back-Angle View</p>
         </div>
         
         <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-          <img src="image/tigermaus_05.jpg" class="w-full hover:scale-105 transition duration-300" />
+          <img src="image/A145_06.webp" class="w-full hover:scale-105 transition duration-300" />
           <p class="text-sm text-gray-400 p-3">Wireframe</p>
         </div>
         
