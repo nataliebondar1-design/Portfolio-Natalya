@@ -5,11 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TS-54 Projects</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    html { scroll-behavior: smooth; }
-    body { background: #0f1115; }
-    .project-section { scroll-margin-top: 80px; }
-  </style>
+ <style>
+  html { scroll-behavior: smooth; }
+  body { background: #0f1115; }
+  .project-section { scroll-margin-top: 80px; }
+
+  /* Кликабельные изображения */
+  .gallery-image {
+    cursor: zoom-in;
+  }
+
+  /* Полноэкранный просмотр */
+  #lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+  }
+
+  #lightbox img {
+    max-width: 95vw;
+    max-height: 95vh;
+    object-fit: contain;
+  }
+</style>
 </head>
 <body class="bg-[#0f1115] text-white font-sans">
 
