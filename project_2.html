@@ -5,6 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FV205b_Alligator</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+  html { scroll-behavior: smooth; }
+  body { background: #0f1115; }
+  .project-section { scroll-margin-top: 80px; }
+
+  /* Кликабельные изображения */
+  .gallery-image {
+    cursor: zoom-in;
+  }
+
+  /* Полноэкранный просмотр */
+  #lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+  }
+
+  #lightbox img {
+    max-width: 95vw;
+    max-height: 95vh;
+    object-fit: contain;
+  }
+</style>
+  
 </head>
 <body class="bg-[#0f1115] text-white font-sans">
 
@@ -71,46 +100,46 @@
       
 
       <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_2.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_2.webp" class="gallery-image w-full object-cover max-h-[700px]" />
          <p class="text-sm text-gray-400 p-3">Rear 3/4 View</p>
       </div>
       
 
       <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_3.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_3.webp" class="gallery-image w-full object-cover max-h-[700px]" />
          <p class="text-sm text-gray-400 p-3">Front 3/4 View</p>
       </div>
       
 
       <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_4.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_4.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">Top 3/4 View </p>
       </div>
       
 
       <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_5.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_5.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">Side View </p>
       </div>
       
 
       <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_6.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_6.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">Rear 3/4 View</p>
       </div>
 
       <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_7.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_7.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">Wireframe</p>
       </div>
       
       <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_8.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_8.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">>Wireframe</p>
       </div>
       
      <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/Aligator_9.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/Aligator_9.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">>Wireframe</p>
       </div>
       
@@ -123,6 +152,36 @@
       ← Back to Portfolio
     </a>
   </section>
+
+  <!-- FULLSCREEN IMAGE VIEW -->
+<div id="lightbox">
+  <img id="lightbox-img" src="" alt="Fullscreen image">
+</div>
+
+      <script>
+  const galleryImages = document.querySelectorAll('.gallery-image');
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+
+  galleryImages.forEach(img => {
+    img.addEventListener('click', function() {
+      lightboxImg.src = this.src;
+      lightbox.style.display = 'flex';
+    });
+  });
+
+  lightbox.addEventListener('click', function() {
+    lightbox.style.display = 'none';
+    lightboxImg.src = '';
+  });
+
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+    }
+  });
+</script>
 
 </body>
 </html>
