@@ -5,6 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Object 260 | Mobile</title>
   <script src="https://cdn.tailwindcss.com"></script>
+   <style>
+  html { scroll-behavior: smooth; }
+  body { background: #0f1115; }
+  .project-section { scroll-margin-top: 80px; }
+
+  /* Кликабельные изображения */
+  .gallery-image {
+    cursor: zoom-in;
+  }
+
+  /* Полноэкранный просмотр */
+  #lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+  }
+
+  #lightbox img {
+    max-width: 95vw;
+    max-height: 95vh;
+    object-fit: contain;
+  }
+</style>
+  
 </head>
 <body class="bg-[#0f1115] text-white font-sans">
 
@@ -29,7 +58,7 @@
   <!-- PROJECT INFO -->
   <section class="max-w-5xl mx-auto px-6 py-16">
     <div class="bg-[#171a21] rounded-3xl border border-[#232733] p-10">
-      <h2 class="text-4xl font-bold mb-6">Mouse | Mobile</h2>
+      <h2 class="text-4xl font-bold mb-6">Object 260 | Mobile</h2>
       
       <p class="text-gray-300 leading-relaxed text-lg mb-8">
         Full-cycle asset creation from low/high poly modeling, concept and camouflage creation
@@ -73,37 +102,37 @@
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
       
       <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/object_1.webp" class="w-full hover:scale-105 transition duration-300" />
-        <p class="text-sm text-gray-400 p-3">Front-Angle View</p>
+        <img src="images/object_1.webp" class="gallery-image w-full object-cover max-h-[700px]" />
+        <p class="text-sm text-gray-400 p-3">Front 3/4 View</p>
       </div>
       
       <div class="rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/images/object_2.webp" class="w-full hover:scale-105 transition duration-300" />
-        <p class="text-sm text-gray-400 p-3">Back-Angle View</p>
+        <img src="images/object_2.webp" class="gallery-image w-full object-cover max-h-[700px]" />
+        <p class="text-sm text-gray-400 p-3">Top 3/4 View</p>
       </div>
       
       <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/object_3.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/object_3.webp" class="gallery-image w-full object-cover max-h-[700px]" />
+        <p class="text-sm text-gray-400 p-3">Top 3/4</p>
+      </div>
+
+        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
+        <img src="images/object_4.webp" class="gallery-image w-full object-cover max-h-[700px]" />
+        <p class="text-sm text-gray-400 p-3">Rear 3/4</p>
+      </div>
+
+        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
+        <img src="images/object_5.webp" class="gallery-image w-full object-cover max-h-[700px]" />
+        <p class="text-sm text-gray-400 p-3">Top 3/4 View</p>
+      </div>
+
+        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
+        <img src="images/object_6.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">Wireframe</p>
       </div>
 
         <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/object_4.webp" class="w-full hover:scale-105 transition duration-300" />
-        <p class="text-sm text-gray-400 p-3">Wireframe</p>
-      </div>
-
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/object_5.webp" class="w-full hover:scale-105 transition duration-300" />
-        <p class="text-sm text-gray-400 p-3">Wireframe</p>
-      </div>
-
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/object_6.webp" class="w-full hover:scale-105 transition duration-300" />
-        <p class="text-sm text-gray-400 p-3">Wireframe</p>
-      </div>
-
-        <div class="md:col-span-2 rounded-2xl overflow-hidden border border-[#232733] bg-[#171a21]">
-        <img src="images/object_7.webp" class="w-full hover:scale-105 transition duration-300" />
+        <img src="images/object_7.webp" class="gallery-image w-full object-cover max-h-[700px]" />
         <p class="text-sm text-gray-400 p-3">Wireframe</p>
       </div>
       
@@ -116,6 +145,36 @@
       ← Back to Portfolio
     </a>
   </section>
+
+  <!-- FULLSCREEN IMAGE VIEW -->
+<div id="lightbox">
+  <img id="lightbox-img" src="" alt="Fullscreen image">
+</div>
+
+      <script>
+  const galleryImages = document.querySelectorAll('.gallery-image');
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+
+  galleryImages.forEach(img => {
+    img.addEventListener('click', function() {
+      lightboxImg.src = this.src;
+      lightbox.style.display = 'flex';
+    });
+  });
+
+  lightbox.addEventListener('click', function() {
+    lightbox.style.display = 'none';
+    lightboxImg.src = '';
+  });
+
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+    }
+  });
+</script>
 
 </body>
 </html>
