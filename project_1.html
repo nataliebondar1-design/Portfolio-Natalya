@@ -146,6 +146,36 @@
       ← Back to Portfolio
     </a>
   </section>
+      
+<!-- FULLSCREEN IMAGE VIEW -->
+<div id="lightbox">
+  <img id="lightbox-img" src="" alt="Fullscreen image">
+</div>
 
+      <script>
+  const galleryImages = document.querySelectorAll('.gallery-image');
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+
+  galleryImages.forEach(img => {
+    img.addEventListener('click', function() {
+      lightboxImg.src = this.src;
+      lightbox.style.display = 'flex';
+    });
+  });
+
+  lightbox.addEventListener('click', function() {
+    lightbox.style.display = 'none';
+    lightboxImg.src = '';
+  });
+
+  document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+      lightbox.style.display = 'none';
+      lightboxImg.src = '';
+    }
+  });
+</script>
+      
 </body>
 </html>
